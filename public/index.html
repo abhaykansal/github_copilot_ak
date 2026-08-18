@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'self';">
+  <title>Create your account</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main id="registration-page" class="page-shell">
+    <section class="registration-panel" aria-labelledby="registration-title">
+      <p class="eyebrow">Member access</p>
+      <h1 id="registration-title">Create your account</h1>
+      <p class="intro">Enter your details to get started.</p>
+      <div id="form-status" class="form-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+      <form id="registration-form" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="first-name">First Name</label><input id="first-name" name="firstName" type="text" autocomplete="given-name" aria-describedby="first-name-error" aria-invalid="false"><p id="first-name-error" class="field-error" hidden></p></div>
+          <div class="field"><label for="last-name">Last Name</label><input id="last-name" name="lastName" type="text" autocomplete="family-name" aria-describedby="last-name-error" aria-invalid="false"><p id="last-name-error" class="field-error" hidden></p></div>
+          <div class="field field-wide"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" aria-invalid="false"><p id="email-error" class="field-error" hidden></p></div>
+          <div class="field"><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="new-password" aria-describedby="password-error" aria-invalid="false"><p id="password-error" class="field-error" hidden></p></div>
+          <div class="field"><label for="age">Age</label><input id="age" name="age" type="number" min="18" max="100" inputmode="numeric" aria-describedby="age-error" aria-invalid="false"><p id="age-error" class="field-error" hidden></p></div>
+          <div class="field field-wide"><label for="country">Country</label><select id="country" name="country" aria-describedby="country-error" aria-invalid="false"><option value="" selected disabled>Select Country</option><option value="India">India</option><option value="United States">United States</option><option value="United Kingdom">United Kingdom</option><option value="Canada">Canada</option><option value="Australia">Australia</option></select><p id="country-error" class="field-error" hidden></p></div>
+        </div>
+        <div class="terms-field"><input id="accepted-terms" name="acceptedTerms" type="checkbox" aria-describedby="terms-error" aria-invalid="false"><label for="accepted-terms">I accept the Terms &amp; Conditions</label><p id="terms-error" class="field-error" hidden></p></div>
+        <button id="submit-button" type="button">Create account</button>
+      </form>
+    </section>
+  </main>
+  <script type="module" src="./browser-entry.js"></script>
+</body>
+</html>
