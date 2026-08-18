@@ -2,24 +2,12 @@
   "name": "github-ai-capstone",
   "version": "0.1.0",
   "private": true,
-  "description": "Jira-driven GitHub Copilot agent workflow",
+  "description": "Client-only registration application",
   "type": "module",
   "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "build:browser": "tsc -p tsconfig.browser.json",
-    "check:publish": "node scripts/verify-public-assets.mjs",
-    "start": "node dist/src/index.js",
-    "test": "node --import tsx --test tests/**/*.test.ts",
-    "test:browser": "npm run build:browser && npm run check:publish && playwright test tests/browser/registration.spec.ts"
-  },
-  "dependencies": {
-    "dotenv": "^16.4.7"
+    "build": "tsc -p tsconfig.browser.json"
   },
   "devDependencies": {
-    "@types/node": "^22.10.2",
-    "@playwright/test": "^1.62.1",
-    "playwright": "^1.62.1",
-    "tsx": "^4.19.2",
     "typescript": "^5.7.2"
   }
 }
